@@ -1,0 +1,8 @@
+{
+  "name": "轻识 SnapOCR",
+  "description": "极简高精度框选文字识别工具：支持网页端屏幕框选、粘贴截图、智能合并段落换行与自动复制，并可一键导出 Windows 本地全局快捷键离线版。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
